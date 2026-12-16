@@ -8,6 +8,7 @@
 
 | Alexandre Thomé | [@usuario1](https://github.com/usuario1) |
 | Victor Domingues | @victordsss(https://github.com/victordsss) |
+| Yan | [@usuario1](https://github.com/usuario1) |
 
 ---
 
